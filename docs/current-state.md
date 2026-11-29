@@ -16,11 +16,11 @@
 
 ### sd/crash-window
 > Can locate the crash window - the gap between two durable steps where a crash forces a duplication-vs-loss choice - and pick the acceptable failure mode.
-- level: applied (unaided); unaided: applied; retention win; events: 10; last: 2026-11-21T00:00:00Z
+- level: applied (unaided); unaided: applied; retention win; events: 11; last: 2026-11-28T00:00:00Z
 
 ### sd/idempotency
 > Can distinguish idempotency (same effect regardless of run count) from retry-safety (caller may retry blindly and still learn the result).
-- level: explained (unaided); unaided: explained; retention win; events: 14; last: 2026-11-22T00:00:00Z
+- level: explained (unaided); unaided: explained; retention win; events: 15; last: 2026-11-28T00:00:00Z
 
 ### sd/invariant
 > Can state the rule a system's state must always satisfy, distinct from the mechanisms (atomicity, guarded writes) that guard it.
@@ -32,7 +32,7 @@
 
 ### sd/keyed-receipt
 > Can design a retry-safe operation: receipt written before the send, retry reads the receipt and returns the recorded result instead of re-executing.
-- level: transferred (unaided); unaided: transferred; retention win; events: 38; last: 2026-11-22T00:00:00Z
+- level: transferred (unaided); unaided: transferred; retention win; events: 39; last: 2026-11-28T00:00:00Z
 
 ### sd/purpose-of-tests
 > Can state what tests buy: regression detection and authorization of output (incl. AI output), not proof of correctness.
@@ -40,7 +40,7 @@
 
 ### sd/reconciliation-job
 > Can design a bounded background job that resolves unknown outcomes via provider query by request ID, escalating to a human when pending too long.
-- level: transferred (unaided); unaided: transferred; retention win; events: 14; last: 2026-11-21T00:00:00Z
+- level: transferred (unaided); unaided: transferred; retention win; events: 15; last: 2026-11-28T00:00:00Z
 
 ### sd/state-machine
 > Can model a lifecycle as named states + allowed transitions, using a middle state (e.g. CLOSING) as a witness to where a crash happened.
@@ -52,7 +52,7 @@
 
 ### sd/timeout-unknown-state
 > After an outside call times out, can enumerate executed/pending/failed, refuse blind retry, and reset to a known state (stay PENDING + provider query).
-- level: applied (unaided); unaided: applied; retention win; events: 16; last: 2026-11-22T00:00:00Z
+- level: applied (unaided); unaided: applied; retention win; events: 17; last: 2026-11-29T00:00:00Z
 
 ### sd/write-boundary
 > Can identify the perimeter of state-changing code paths and knows invariants must be enforced on every write path.
