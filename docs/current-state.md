@@ -8,7 +8,7 @@
 
 ### sd/atomicity
 > Can identify which writes belong in one atomic unit (all-or-nothing, rollback) and place the boundary relative to the point of no return.
-- level: explained (unaided); unaided: explained; retention win; events: 11; last: 2026-11-24T00:00:00Z
+- level: explained (unaided); unaided: explained; retention win; events: 12; last: 2026-11-29T00:00:00Z
 
 ### sd/backoff
 > Can explain multiplicative wait between retries and why it protects a recovering dependency.
@@ -56,4 +56,4 @@
 
 ### sd/write-boundary
 > Can identify the perimeter of state-changing code paths and knows invariants must be enforced on every write path.
-- level: recalled (unaided); unaided: recalled; retention win; events: 10; last: 2026-11-23T00:00:00Z
+- level: recalled (coached); unaided: recalled; retention win; events: 11; last: 2026-11-29T00:00:00Z
