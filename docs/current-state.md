@@ -16,7 +16,7 @@
 
 ### sd/crash-window
 > Can locate the crash window - the gap between two durable steps where a crash forces a duplication-vs-loss choice - and pick the acceptable failure mode.
-- level: applied (unaided); unaided: applied; retention win; events: 11; last: 2026-11-28T00:00:00Z
+- level: applied (unaided); unaided: applied; retention win; events: 12; last: 2026-12-04T00:00:00Z
 
 ### sd/idempotency
 > Can distinguish idempotency (same effect regardless of run count) from retry-safety (caller may retry blindly and still learn the result).
@@ -24,7 +24,7 @@
 
 ### sd/invariant
 > Can state the rule a system's state must always satisfy, distinct from the mechanisms (atomicity, guarded writes) that guard it.
-- level: transferred (unaided); unaided: transferred; retention win; events: 18; last: 2026-11-26T00:00:00Z
+- level: transferred (unaided); unaided: transferred; retention win; events: 19; last: 2026-12-03T00:00:00Z
 
 ### sd/jitter
 > Can explain how randomizing retry timing breaks lockstep so a retrying crowd does not arrive in waves.
