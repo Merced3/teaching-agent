@@ -56,4 +56,4 @@
 
 ### sd/write-boundary
 > Can identify the perimeter of state-changing code paths and knows invariants must be enforced on every write path.
-- level: recalled (coached); unaided: recalled; retention win; events: 11; last: 2026-11-29T00:00:00Z
+- level: recalled (coached); unaided: recalled; retention win; events: 12; last: 2026-12-05T00:00:00Z
